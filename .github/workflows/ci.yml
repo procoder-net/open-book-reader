@@ -8,6 +8,9 @@ jobs:
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: '17' }
       - uses: android-actions/setup-android@v3
+        with:
+          # the action's default list includes the removed 'tools' package, which fails on current runners
+          packages: 'platform-tools platforms;android-34 build-tools;34.0.0'
       - name: Unit tests
         run: ./gradlew testDebugUnitTest --no-daemon
       - name: Build APK
