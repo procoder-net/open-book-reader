@@ -1,0 +1,12 @@
+Open Book Reader
+Copyright 2026 The Open Book Reader Authors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Open Book Reader is an independent app. It is not affiliated with, endorsed by,
+or sponsored by the Internet Archive. "Internet Archive" and "archive.org" are
+used only to describe where public books are fetched from.
+
+Book content shown by the app is fetched at run time from archive.org or from
+files the user picks on their own device. No book content is distributed in
+this repository.

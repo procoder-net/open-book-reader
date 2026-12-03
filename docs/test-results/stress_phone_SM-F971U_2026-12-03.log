@@ -1,0 +1,6 @@
+{'book': 'Tafseer jawahir ul quran muqadimah', 'kind': 'large', 'first_page_ms': 43, 'pages_shown': 55, 'uncached_p50_ms': 32, 'uncached_p95_ms': 48, 'cached_p95_ms': 1, 'max_ms': 48, 'pss_mb': 314, 'crash': False, 'result': 'PASS'}
+{'book': '3part3', 'kind': 'large', 'first_page_ms': 36, 'pages_shown': 61, 'uncached_p50_ms': 34, 'uncached_p95_ms': 88, 'cached_p95_ms': 1, 'max_ms': 88, 'pss_mb': 352, 'crash': False, 'result': 'PASS'}
+{'book': '3part1', 'kind': 'large', 'first_page_ms': 46, 'pages_shown': 61, 'uncached_p50_ms': 38, 'uncached_p95_ms': 76, 'cached_p95_ms': 1, 'max_ms': 76, 'pss_mb': 352, 'crash': False, 'result': 'PASS'}
+{'book': '3part2', 'kind': 'large', 'first_page_ms': 40, 'pages_shown': 61, 'uncached_p50_ms': 36, 'uncached_p95_ms': 53, 'cached_p95_ms': 0, 'max_ms': 53, 'pss_mb': 395, 'crash': False, 'result': 'PASS'}
+{'book': 'stress 3000 pages', 'kind': 'huge-count', 'first_page_ms': 21, 'pages_shown': 61, 'uncached_p50_ms': 9, 'uncached_p95_ms': 21, 'cached_p95_ms': 1, 'max_ms': 21, 'pss_mb': 364, 'crash': False, 'result': 'PASS'}
+# Run stopped by owner before: giant page, mixed sizes, locked, corrupt, empty (covered on the emulator run).

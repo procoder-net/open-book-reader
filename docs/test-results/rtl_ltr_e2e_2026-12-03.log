@@ -1,0 +1,37 @@
+PASS  [RTL book, en UI] go to page 20: got 20 want 20
+PASS  [RTL book, en UI] swipe finger right: got 1 want 1
+PASS  [RTL book, en UI] swipe finger left: got -1 want -1
+PASS  [RTL book, en UI] Next button on screen side: got left want left
+PASS  [RTL book, en UI] tap Next: got 1 want 1
+PASS  [RTL book, en UI] tap Previous: got -1 want -1
+PASS  [RTL book, en UI] volume-down = next: got 1 want 1
+PASS  [RTL book, en UI] after flip: swipe finger right: got -1 want -1
+PASS  [RTL book, en UI] after flip: Next side: got right want right
+PASS  [LTR book, en UI] go to page 20: got 20 want 20
+PASS  [LTR book, en UI] swipe finger right: got -1 want -1
+PASS  [LTR book, en UI] swipe finger left: got 1 want 1
+PASS  [LTR book, en UI] Next button on screen side: got right want right
+PASS  [LTR book, en UI] tap Next: got 1 want 1
+PASS  [LTR book, en UI] tap Previous: got -1 want -1
+PASS  [LTR book, en UI] volume-down = next: got 1 want 1
+PASS  [LTR book, en UI] after flip: swipe finger right: got 1 want 1
+PASS  [LTR book, en UI] after flip: Next side: got left want left
+PASS  [RTL book, ur UI] go to page 20: got 20 want 20
+PASS  [RTL book, ur UI] swipe finger right: got 1 want 1
+PASS  [RTL book, ur UI] swipe finger left: got -1 want -1
+PASS  [RTL book, ur UI] Next button on screen side: got left want left
+PASS  [RTL book, ur UI] tap Next: got 1 want 1
+PASS  [RTL book, ur UI] tap Previous: got -1 want -1
+PASS  [RTL book, ur UI] volume-down = next: got 1 want 1
+PASS  [RTL book, ur UI] after flip: swipe finger right: got -1 want -1
+PASS  [RTL book, ur UI] after flip: Next side: got right want right
+PASS  [LTR book, ur UI] go to page 20: got 20 want 20
+PASS  [LTR book, ur UI] swipe finger right: got -1 want -1
+PASS  [LTR book, ur UI] swipe finger left: got 1 want 1
+PASS  [LTR book, ur UI] Next button on screen side: got right want right
+PASS  [LTR book, ur UI] tap Next: got 1 want 1
+PASS  [LTR book, ur UI] tap Previous: got -1 want -1
+PASS  [LTR book, ur UI] volume-down = next: got 1 want 1
+PASS  [LTR book, ur UI] after flip: swipe finger right: got 1 want 1
+PASS  [LTR book, ur UI] after flip: Next side: got left want left
+not found: More

@@ -1,0 +1,5 @@
+{'book': 'Tafseer jawahir ul quran muqadimah', 'kind': 'large', 'first_page_ms': 33, 'pages_shown': 55, 'uncached_p50_ms': 33, 'uncached_p95_ms': 35, 'cached_p95_ms': 1, 'max_ms': 35, 'pss_mb': 156, 'crash': False, 'result': 'PASS'}
+{'book': '3part1', 'kind': 'large', 'first_page_ms': 35, 'pages_shown': 61, 'uncached_p50_ms': 34, 'uncached_p95_ms': 101, 'cached_p95_ms': 1, 'max_ms': 101, 'pss_mb': 157, 'crash': False, 'result': 'PASS'}
+{'book': '3part2', 'kind': 'large', 'first_page_ms': 32, 'pages_shown': 61, 'uncached_p50_ms': 34, 'uncached_p95_ms': 93, 'cached_p95_ms': 1, 'max_ms': 93, 'pss_mb': 155, 'crash': False, 'result': 'PASS'}
+{'book': '3part3', 'kind': 'large', 'first_page_ms': 32, 'pages_shown': 61, 'uncached_p50_ms': 34, 'uncached_p95_ms': 92, 'cached_p95_ms': 1, 'max_ms': 92, 'pss_mb': 137, 'crash': False, 'result': 'PASS'}
+{'book': 'stress 3000 pages', 'kind': 'huge-count', 'result': 'NOT IN LIBRARY'}

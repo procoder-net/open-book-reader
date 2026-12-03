@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "shelves": [
+    {"title": "قرآن و تفسیر · Quran & Tafseer (Urdu)", "query": "tafseer OR tafsir OR quran", "lang": "urd"},
+    {"title": "اردو ادب · Urdu literature", "query": "urdu adab OR shayari OR novel", "lang": "urd"},
+    {"title": "حدیث · Hadith (Urdu)", "query": "hadith OR hadees", "lang": "urd"},
+    {"title": "العربية · Arabic classics", "query": "tafsir OR hadith OR fiqh", "lang": "ara"},
+    {"title": "Classic English books", "query": "classic literature", "lang": "eng"}
+  ]
+}

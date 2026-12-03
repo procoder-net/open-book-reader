@@ -1,0 +1,62 @@
+[
+ {
+  "book": "stress 3000 pages",
+  "kind": "huge-count",
+  "first_page_ms": 34,
+  "pages_shown": 61,
+  "uncached_p50_ms": 17,
+  "uncached_p95_ms": 34,
+  "cached_p95_ms": 0,
+  "max_ms": 34,
+  "pss_mb": 175,
+  "crash": false,
+  "result": "PASS"
+ },
+ {
+  "book": "stress giant page",
+  "kind": "giant",
+  "first_page_ms": 27,
+  "pages_shown": 13,
+  "uncached_p50_ms": 27,
+  "uncached_p95_ms": 27,
+  "cached_p95_ms": 0,
+  "max_ms": 27,
+  "pss_mb": 110,
+  "crash": false,
+  "result": "PASS"
+ },
+ {
+  "book": "stress mixed sizes",
+  "kind": "mixed",
+  "first_page_ms": 28,
+  "pages_shown": 53,
+  "uncached_p50_ms": 16,
+  "uncached_p95_ms": 28,
+  "cached_p95_ms": 1,
+  "max_ms": 28,
+  "pss_mb": 167,
+  "crash": false,
+  "result": "PASS"
+ },
+ {
+  "book": "stress locked",
+  "kind": "locked",
+  "open": "message: \u2068stress locked\u2069",
+  "crash": false,
+  "result": "PASS"
+ },
+ {
+  "book": "stress corrupt",
+  "kind": "corrupt",
+  "open": "message: This file was moved. Find it again",
+  "crash": false,
+  "result": "PASS"
+ },
+ {
+  "book": "stress empty",
+  "kind": "empty",
+  "open": "message: This file was moved. Find it again",
+  "crash": false,
+  "result": "PASS"
+ }
+]
